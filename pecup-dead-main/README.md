@@ -1,4 +1,4 @@
-# pecup-dead
+
 # PEC.UP
 
 🚧 Currently under maintenance
