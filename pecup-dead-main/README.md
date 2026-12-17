@@ -11,5 +11,8 @@ An academic resource platform for engineering students: notes, assignments, prev
 - Dashboards for students, class representatives and admins
 - Bulk semester promotion
 
+## Tech stack
+Next.js, React, TypeScript, Tailwind CSS, Supabase, NextAuth, Redis
+
 ## My contribution
 Backend APIs, dashboard features, database design, system integration, authentication and deployment support.
